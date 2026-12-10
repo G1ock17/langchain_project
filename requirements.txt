@@ -1,0 +1,16 @@
+# Ноутбук с примером парсинга
+ipykernel
+
+# Загрузка страниц и разбор HTML
+requests
+beautifulsoup4
+
+# Настройки, модель, инструменты и граф диалога
+python-dotenv
+langchain-core>=1,<2
+langchain-openai>=1,<2
+langgraph>=1,<2
+pydantic>=2,<3
+
+# Локальная база векторов и метаданных
+qdrant-client>=1.14,<2
